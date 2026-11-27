@@ -1,15 +1,95 @@
-body{
-    background-color: brown;
-    color: white;
-    margin: 0;
+/* Custom Luxury Animations & Glass Effects for IJHAYCLASSICS */
+
+/* Smoked Backdrop Filter Modules */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.parent{
-    /* width: 80%; */
-    background-color: blue;
-    padding: 50;
-    margin:0, auto;
-    width: 50%;
-    
+/* Fluid Hover Displacements */
+.glass-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(212, 175, 55, 0.4);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(212, 175, 55, 0.05);
+    transform: translateY(-4px);
 }
 
+/* Service arrow displacement animation */
+.tracking-arrow {
+    transition: transform 0.3s ease;
+}
+.glass-card:hover .tracking-arrow {
+    transform: translateX(6px);
+}
+
+/* Ambient Background Float Timelines */
+@keyframes float-slow {
+    0%, 100% { 
+        transform: translateY(0px) scale(1); 
+    }
+    50% { 
+        transform: translateY(-20px) scale(1.05); 
+    }
+}
+
+.animate-float {
+    animation: float-slow 8s ease-in-out infinite;
+}
+
+.animation-delay-negative {
+    animation-delay: -4s;
+}
+
+/* Golden Halo Accent Overlays */
+.gold-glow:hover {
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.5);
+}
+
+/* Audio Player Wave Animation Layouts */
+.sound-wave span {
+    display: inline-block;
+    width: 2px;
+    background-color: #ffffff;
+    height: 100%;
+    border-radius: 4px;
+}
+.sound-wave span:nth-child(1) { height: 40%; }
+.sound-wave span:nth-child(2) { height: 80%; }
+.sound-wave span:nth-child(3) { height: 30%; }
+.sound-wave span:nth-child(4) { height: 60%; }
+
+.group:hover .sound-wave span {
+    animation: bounce-wave 0.8s ease-in-out infinite alternate;
+    background-color: #D4AF37;
+}
+
+.group:hover .sound-wave span:nth-child(2) { animation-delay: 0.15s; }
+.group:hover .sound-wave span:nth-child(3) { animation-delay: 0.3s; }
+.group:hover .sound-wave span:nth-child(4) { animation-delay: 0.45s; }
+
+@keyframes bounce-wave {
+    0% { transform: scaleY(1); }
+    100% { transform: scaleY(0.3); }
+}
+
+/* Premium Component Webkit Scrollbar Controls */
+::-webkit-scrollbar { 
+    width: 8px; 
+}
+
+::-webkit-scrollbar-track { 
+    background: #0A0A0A; 
+}
+
+::-webkit-scrollbar-thumb { 
+    background: #141414; 
+    border: 1px solid rgba(212, 175, 55, 0.2); 
+    border-radius: 4px; 
+}
+
+::-webkit-scrollbar-thumb:hover { 
+    background: #D4AF37; 
+}

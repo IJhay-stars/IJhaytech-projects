@@ -1,16 +1,514 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ijhayclassics webpage </title>
-
-    <h1>Ijhayclassics music worldwide</h1>
-    <h2>Create. Unique. Unforgetable..</h2>
-
-    <p>Book me now</p>
-</head>
-<body>
+    <title>IJHAYCLASSICS | Official Artist & Creative Brand Portfolio</title>
     
+    <!-- Link to Separated Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS Engine CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlack: '#0A0A0A',
+                        brandCharcoal: '#141414',
+                        brandGold: '#D4AF37',
+                        brandPurple: '#8B5CF6',
+                    },
+                    fontFamily: {
+                        display: ['Syne', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Global Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Vector Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-brandBlack text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- AMBIENT BACKGROUND GLOW EFFECTS -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute top-[-10%] left-[-15%] w-[60vw] h-[60vw] rounded-full bg-brandPurple/10 blur-[130px] animate-float"></div>
+        <div class="absolute bottom-[-10%] right-[-15%] w-[50vw] h-[50vw] rounded-full bg-brandGold/5 blur-[150px] animate-float animation-delay-negative"></div>
+    </div>
+
+    <!-- FLOATING ACTION HUBS -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+        <a href="#booking" class="bg-brandGold text-black font-bold px-6 py-3.5 rounded-full shadow-[0_4px_20px_rgba(212,175,55,0.3)] hover:scale-105 transition-all duration-300 flex items-center gap-2 text-sm tracking-wider uppercase gold-glow">
+            <i class="fa-solid fa-calendar-check"></i> Book Now
+        </a>
+    </div>
+
+    <!-- LUXURY NAVIGATION HEADSET -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-brandBlack/40 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <a href="#" class="font-display text-xl tracking-[0.25em] font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-brandGold">
+                IJHAYCLASSICS
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-xs tracking-[0.2em] uppercase font-medium text-gray-400">
+                <a href="#about" class="hover:text-brandGold transition-colors">About</a>
+                <a href="#services" class="hover:text-brandGold transition-colors">Services</a>
+                <a href="#showcase" class="hover:text-brandGold transition-colors">Music</a>
+                <a href="#portfolio" class="hover:text-brandGold transition-colors">Portfolio</a>
+                <a href="#why-choose" class="hover:text-brandGold transition-colors">Identity</a>
+                <a href="#booking" class="hover:text-brandGold transition-colors">Inquiries</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#showcase" class="text-white hover:text-brandGold transition-colors p-2 text-sm">
+                    <i class="fa-solid fa-waveform-lines"></i>
+                </a>
+                <a href="#booking" class="border border-brandGold/40 text-brandGold text-xs tracking-widest uppercase font-semibold px-6 py-3 rounded-full hover:bg-brandGold hover:text-black transition-all duration-300">
+                    Get In Touch
+                </a>
+            </div>
+
+            <button onclick="toggleMobileMenu()" class="md:hidden text-white text-2xl focus:outline-none">
+                <i id="menu-icon" class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Responsive Drawer -->
+        <div id="mobile-menu" class="hidden fixed inset-0 top-24 bg-brandBlack/95 backdrop-blur-lg z-40 flex flex-col p-8 gap-6 text-lg tracking-widest uppercase font-display border-t border-white/5">
+            <a href="#about" onclick="toggleMobileMenu()" class="border-b border-white/5 pb-3 text-gray-300">About</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="border-b border-white/5 pb-3 text-gray-300">Services</a>
+            <a href="#showcase" onclick="toggleMobileMenu()" class="border-b border-white/5 pb-3 text-gray-300">Music</a>
+            <a href="#portfolio" onclick="toggleMobileMenu()" class="border-b border-white/5 pb-3 text-gray-300">Portfolio</a>
+            <a href="#booking" onclick="toggleMobileMenu()" class="text-brandGold py-2">Book Session</a>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- HERO CORE -->
+        <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-t from-brandBlack via-brandBlack/20 to-brandBlack z-10"></div>
+                <div class="absolute inset-0 bg-black/50 z-10"></div>
+                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop" class="w-full h-full object-cover opacity-40 scale-105" alt="Stage Performance View">
+            </div>
+
+            <div class="max-w-5xl mx-auto px-6 text-center relative z-20 flex flex-col items-center mt-16">
+                <span class="text-brandGold uppercase tracking-[0.4em] text-xs font-semibold mb-6 block bg-brandGold/10 px-4 py-1.5 rounded-full backdrop-blur-sm">
+                    Virtuoso • Producer • Creative Entrepreneur
+                </span>
+                <h1 class="text-4xl sm:text-6xl md:text-8xl font-display font-black tracking-tight uppercase leading-none mb-8">
+                    Creating Music That <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-white/80 to-brandGold/60">Speaks To The Soul</span>
+                </h1>
+                <p class="text-xs sm:text-sm md:text-base tracking-[0.25em] uppercase font-light text-gray-400 max-w-3xl mb-12 leading-relaxed">
+                    Professional Musician <span class="text-brandGold">•</span> Producer <span class="text-brandGold">•</span> Songwriter <span class="text-brandGold">•</span> Performer
+                </p>
+                <div class="flex flex-col sm:flex-row gap-5 w-full sm:w-auto">
+                    <a href="#booking" class="px-8 py-4 bg-white text-black font-semibold tracking-wider text-sm rounded-full hover:bg-brandGold transition-all duration-300 transform hover:-translate-y-1 shadow-lg shadow-white/5 flex items-center justify-center gap-2 group">
+                        Book IJHAYCLASSICS 
+                        <i class="fa-solid fa-arrow-up-right group-hover:rotate-45 transition-transform duration-300"></i>
+                    </a>
+                    <a href="#showcase" class="px-8 py-4 bg-white/5 backdrop-blur-md border border-white/10 text-white font-semibold tracking-wider text-sm rounded-full hover:bg-white/10 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-circle-play text-brandGold"></i> Listen To My Music
+                    </a>
+                </div>
+            </div>
+
+            <div class="absolute bottom-12 left-8 hidden md:flex items-center gap-3 bg-white/5 backdrop-blur-md px-5 py-2.5 rounded-full border border-white/10">
+                <div class="flex items-end gap-[3px] h-3.5 w-5">
+                    <span class="w-[3px] bg-brandGold h-full rounded-full animate-pulse"></span>
+                    <span class="w-[3px] bg-brandGold h-1/2 rounded-full animate-pulse" style="animation-delay: 0.2s"></span>
+                    <span class="w-[3px] bg-brandGold h-3/4 rounded-full animate-pulse" style="animation-delay: 0.4s"></span>
+                </div>
+                <span class="text-[10px] uppercase tracking-[0.2em] text-gray-400 font-mono">Master Audio Interface Connected</span>
+            </div>
+        </section>
+
+        <!-- BIOGRAPHY PANEL -->
+        <section id="about" class="py-24 md:py-32 max-w-7xl mx-auto px-6 border-t border-white/5">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+                <div class="lg:col-span-5 relative group">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brandBlack via-transparent to-transparent z-10"></div>
+                    <div class="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-brandGold/20 to-brandPurple/20 blur-xl opacity-40 group-hover:opacity-70 transition duration-1000"></div>
+                    <div class="relative overflow-hidden rounded-2xl border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" class="w-full aspect-[4/5] object-cover filter grayscale hover:grayscale-0 transition-all duration-700 scale-100 group-hover:scale-105" alt="Studio Portrait Portrait">
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="space-y-3">
+                        <span class="text-brandGold uppercase tracking-[0.3em] text-xs font-semibold block">The Maestro's Journey</span>
+                        <h2 class="text-3xl md:text-5xl font-display font-bold uppercase tracking-tight">Elegance in Sound, Mastered by Execution.</h2>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed text-sm md:text-base font-light">
+                        IJHAYCLASSICS stands at the apex intersection of classic acoustic soul and modern sound design engineering. As an accomplished instrumentalist, vocalist, and high-tier music producer, he creates rich sonic environments engineered specifically for unforgettable corporate, spiritual, and artistic events worldwide.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="p-6 bg-brandCharcoal/40 rounded-xl border border-white/5">
+                            <div class="text-3xl font-display font-extrabold text-white mb-1">15+</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-500">Years of Experience</div>
+                        </div>
+                        <div class="p-6 bg-brandCharcoal/40 rounded-xl border border-white/5">
+                            <div class="text-3xl font-display font-extrabold text-brandGold mb-1">500+</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-500">Global Performances</div>
+                        </div>
+                        <div class="p-6 bg-brandCharcoal/40 rounded-xl border border-white/5">
+                            <div class="text-3xl font-display font-extrabold text-brandGold mb-1">100+</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-500">Projects Completed</div>
+                        </div>
+                        <div class="p-6 bg-brandCharcoal/40 rounded-xl border border-white/5">
+                            <div class="text-3xl font-display font-extrabold text-white mb-1">50+</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-500">Collaborations</div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 flex items-center justify-between border-t border-white/5">
+                        <div>
+                            <p class="text-xs uppercase tracking-widest text-gray-500 italic font-mono">Authentication Verified</p>
+                            <p class="font-display text-sm tracking-widest uppercase mt-1 font-bold text-white">IJHAYCLASSICS BRAND</p>
+                        </div>
+                        <span class="text-3xl text-brandGold/40 font-serif tracking-widest select-none font-light">IjhClassics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES DECK -->
+        <section id="services" class="py-24 bg-brandCharcoal/20 border-y border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span class="text-brandGold uppercase tracking-[0.3em] text-xs font-semibold block">Tailored Architecture</span>
+                    <h2 class="text-3xl md:text-5xl font-display font-bold uppercase tracking-tight">Core Creative Offerings</h2>
+                    <p class="text-gray-500 text-xs sm:text-sm font-light">Premium musical arrangements built with state-of-the-art technological backbones for corporate, artistic, and public applications.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="glass-card rounded-2xl p-8 flex flex-col justify-between group">
+                        <div class="space-y-6">
+                            <div class="w-12 h-12 rounded-xl bg-brandGold/10 flex items-center justify-center text-brandGold border border-brandGold/20 text-xl"><i class="fa-solid fa-microphone-lines"></i></div>
+                            <div class="space-y-2">
+                                <h3 class="text-xl font-bold tracking-tight">Live Performances</h3>
+                                <p class="text-xs text-gray-400 leading-relaxed font-light">Premium curation for Luxury Weddings, Stadium Concerts, Elite Church Programs, and Corporate Gala Events.</p>
+                            </div>
+                        </div>
+                        <span class="text-[11px] uppercase tracking-widest text-brandGold mt-8 block font-mono tracking-arrow">Inquire Option &rarr;</span>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-8 flex flex-col justify-between group">
+                        <div class="space-y-6">
+                            <div class="w-12 h-12 rounded-xl bg-brandPurple/10 flex items-center justify-center text-brandPurple border border-brandPurple/20 text-xl"><i class="fa-solid fa-sliders"></i></div>
+                            <div class="space-y-2">
+                                <h3 class="text-xl font-bold tracking-tight">Music Production</h3>
+                                <p class="text-xs text-gray-400 leading-relaxed font-light">Bespoke luxury Beat Making, analog/digital multi-track Recording, premium Mixing, and Dolby Atmos Mastering engineering.</p>
+                            </div>
+                        </div>
+                        <span class="text-[11px] uppercase tracking-widest text-brandGold mt-8 block font-mono tracking-arrow">Inquire Option &rarr;</span>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-8 flex flex-col justify-between group">
+                        <div class="space-y-6">
+                            <div class="w-12 h-12 rounded-xl bg-brandGold/10 flex items-center justify-center text-brandGold border border-brandGold/20 text-xl"><i class="fa-solid fa-pen-nib"></i></div>
+                            <div class="space-y-2">
+                                <h3 class="text-xl font-bold tracking-tight">Songwriting</h3>
+                                <p class="text-xs text-gray-400 leading-relaxed font-light">Custom composition for original studio tracks, commercial advertising hooks, and high-impact cinematic scoring.</p>
+                            </div>
+                        </div>
+                        <span class="text-[11px] uppercase tracking-widest text-brandGold mt-8 block font-mono tracking-arrow">Inquire Option &rarr;</span>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-8 flex flex-col justify-between group">
+                        <div class="space-y-6">
+                            <div class="w-12 h-12 rounded-xl bg-brandPurple/10 flex items-center justify-center text-brandPurple border border-brandPurple/20 text-xl"><i class="fa-solid fa-compass"></i></div>
+                            <div class="space-y-2">
+                                <h3 class="text-xl font-bold tracking-tight">Consultation</h3>
+                                <p class="text-xs text-gray-400 leading-relaxed font-light">Full-scale Artist Development, structural creative brand pathing, and strategic deployment direction for musicians.</p>
+                            </div>
+                        </div>
+                        <span class="text-[11px] uppercase tracking-widest text-brandGold mt-8 block font-mono tracking-arrow">Inquire Option &rarr;</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STREAMING AUDIO MATRIX -->
+        <section id="showcase" class="py-24 max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-4 lg:sticky lg:top-32 space-y-6">
+                    <span class="text-brandGold uppercase tracking-[0.3em] text-xs font-semibold block">Now Streaming</span>
+                    <h2 class="text-3xl md:text-4xl font-display font-bold uppercase tracking-tight">Digital Audio <br>Showcase</h2>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">Preview recent records, instrumental architectures, and album tracking projects produced entirely inside the IJHAYCLASSICS audio environments.</p>
+                    <div class="pt-4 flex gap-3">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-brandGold hover:text-black transition-all text-sm"><i class="fa-brands fa-spotify"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-brandGold hover:text-black transition-all text-sm"><i class="fa-brands fa-apple"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-brandGold hover:text-black transition-all text-sm"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-8 bg-brandCharcoal rounded-2xl border border-white/5 p-6 md:p-8 space-y-6 shadow-2xl">
+                    <div class="flex items-center justify-between border-b border-white/5 pb-4">
+                        <div class="flex items-center gap-3">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
+                            <span class="text-xs uppercase tracking-widest text-gray-400 font-mono">Active Monitoring Protocol</span>
+                        </div>
+                        <span class="text-xs text-gray-500 font-mono">3 Tracks Synchronized</span>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-4 bg-brandBlack/50 border border-white/5 rounded-xl hover:bg-white/5 transition-all group">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-lg bg-brandCharcoal relative overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=100&auto=format&fit=crop" class="object-cover w-full h-full opacity-80" alt="Track Art">
+                                    <button class="absolute inset-0 bg-black/60 flex items-center justify-center text-brandGold opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-solid fa-play text-xs"></i></button>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold tracking-wide">Symphony of the Soul</h4>
+                                    <p class="text-[11px] text-gray-500 mt-0.5">Original Instrumental Master</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-6">
+                                <div class="hidden sm:flex items-end gap-[2px] h-3 w-16 opacity-40 group-hover:opacity-100 transition-opacity sound-wave">
+                                    <span></span><span></span><span></span><span></span>
+                                </div>
+                                <span class="text-xs text-gray-500 font-mono">04:12</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between p-4 bg-brandBlack/50 border border-white/5 rounded-xl hover:bg-white/5 transition-all group">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-lg bg-brandCharcoal relative overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?q=80&w=100&auto=format&fit=crop" class="object-cover w-full h-full opacity-80" alt="Track Art">
+                                    <button class="absolute inset-0 bg-black/60 flex items-center justify-center text-brandGold opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-solid fa-play text-xs"></i></button>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold tracking-wide">Elegance In Motion</h4>
+                                    <p class="text-[11px] text-gray-500 mt-0.5">Commercial Sound Score</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-6">
+                                <div class="hidden sm:flex items-end gap-[2px] h-3 w-16 opacity-40 group-hover:opacity-100 transition-opacity sound-wave">
+                                    <span></span><span></span><span></span><span></span>
+                                </div>
+                                <span class="text-xs text-gray-500 font-mono">03:45</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between p-4 bg-brandBlack/50 border border-white/5 rounded-xl hover:bg-white/5 transition-all group">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-lg bg-brandCharcoal relative overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=100&auto=format&fit=crop" class="object-cover w-full h-full opacity-80" alt="Track Art">
+                                    <button class="absolute inset-0 bg-black/60 flex items-center justify-center text-brandGold opacity-0 group-hover:opacity-100 transition-opacity"><i class="fa-solid fa-play text-xs"></i></button>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold tracking-wide">Deep Worship Realized</h4>
+                                    <p class="text-[11px] text-gray-500 mt-0.5">Live Concert Performance</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-6">
+                                <div class="hidden sm:flex items-end gap-[2px] h-3 w-16 opacity-40 group-hover:opacity-100 transition-opacity sound-wave">
+                                    <span></span><span></span><span></span><span></span>
+                                </div>
+                                <span class="text-xs text-gray-500 font-mono">06:21</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VISUAL PORTFOLIO MASONRY -->
+        <section id="portfolio" class="py-24 bg-brandCharcoal/10 border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4">
+                    <div class="space-y-3">
+                        <span class="text-brandGold uppercase tracking-[0.3em] text-xs font-semibold block">Capturing Moments</span>
+                        <h2 class="text-3xl md:text-5xl font-display font-bold uppercase tracking-tight">Recent Sessions</h2>
+                    </div>
+                    <p class="text-gray-500 text-xs sm:text-sm max-w-sm font-light">Visual markers captured from high-profile recording environments and key main stage deployments globally.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="relative group overflow-hidden rounded-2xl border border-white/10 aspect-video sm:aspect-square lg:aspect-video">
+                        <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105" alt="Stage Scene">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                        <div class="absolute bottom-6 left-6 z-20">
+                            <span class="text-[10px] uppercase font-mono tracking-widest text-brandGold bg-brandGold/10 px-2.5 py-1 rounded-md border border-brandGold/20">Live Event</span>
+                            <h4 class="text-base font-bold mt-2 tracking-wide">Main Stage Corporate Gathering</h4>
+                        </div>
+                    </div>
+
+                    <div class="relative group overflow-hidden rounded-2xl border border-white/10 aspect-video sm:aspect-auto">
+                        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105" alt="Console Setup">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                        <div class="absolute bottom-6 left-6 z-20">
+                            <span class="text-[10px] uppercase font-mono tracking-widest text-brandGold bg-brandGold/10 px-2.5 py-1 rounded-md border border-brandGold/20">Studio Tracking</span>
+                            <h4 class="text-base font-bold mt-2 tracking-wide">Album Production Cycles</h4>
+                        </div>
+                    </div>
+
+                    <div class="relative group overflow-hidden rounded-2xl border border-white/10 aspect-video sm:aspect-square lg:aspect-video">
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd6a?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105" alt="Vocal Tracking">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                        <div class="absolute bottom-6 left-6 z-20">
+                            <span class="text-[10px] uppercase font-mono tracking-widest text-brandGold bg-brandGold/10 px-2.5 py-1 rounded-md border border-brandGold/20">Vocal Session</span>
+                            <h4 class="text-base font-bold mt-2 tracking-wide">Original Scoring Layouts</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LUXURY IDENTITY METRICS -->
+        <section id="why-choose" class="py-24 max-w-7xl mx-auto px-6 border-t border-white/5">
+            <div class="text-center max-w-2xl mx-auto mb-20 space-y-3">
+                <span class="text-brandGold uppercase tracking-[0.3em] text-xs font-semibold block">The Identity Core</span>
+                <h2 class="text-3xl md:text-5xl font-display font-bold uppercase tracking-tight">Standard of Excellence</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-brandCharcoal/30 border border-white/5 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-6 text-6xl text-white/5 font-display font-extrabold select-none">01</div>
+                    <h3 class="text-lg font-bold tracking-tight mb-4 flex items-center gap-2"><i class="fa-solid fa-crown text-brandGold text-sm"></i> Absolute Professionalism</h3>
+                    <p class="text-xs text-gray-400 font-light leading-relaxed">Timelines strictly met, transparent planning milestones utilized, and polished deployment guaranteed regardless of environmental constraints.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-brandCharcoal/30 border border-white/5 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-6 text-6xl text-white/5 font-display font-extrabold select-none">02</div>
+                    <h3 class="text-lg font-bold tracking-tight mb-4 flex items-center gap-2"><i class="fa-solid fa-wand-magic-sparkles text-brandGold text-sm"></i> Distinct Artistic Style</h3>
+                    <p class="text-xs text-gray-400 font-light leading-relaxed">Blending classical technical principles with state-of-the-art modern technical execution to deliver completely individualized sonic outputs.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-brandCharcoal/30 border border-white/5 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-6 text-6xl text-white/5 font-display font-extrabold select-none">03</div>
+                    <h3 class="text-lg font-bold tracking-tight mb-4 flex items-center gap-2"><i class="fa-solid fa-volume-high text-brandGold text-sm"></i> Pristine Acoustic Quality</h3>
+                    <p class="text-xs text-gray-400 font-light leading-relaxed">Utilizing highest tier industry hardware, structural acoustic modeling patterns, and elite vocal processing systems.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING ENGINE PORTAL -->
+        <section id="booking" class="py-24 bg-gradient-to-b from-brandBlack to-brandCharcoal border-t border-white/5 relative">
+            <div class="max-w-4xl mx-auto px-6 relative z-10">
+                <div class="text-center mb-16 space-y-4">
+                    <span class="text-brandGold uppercase tracking-[0.3em] text-xs font-semibold block">Secure Reservation Portals</span>
+                    <h2 class="text-3xl md:text-5xl font-display font-bold uppercase tracking-tight">Let's Create An Unforgettable Experience</h2>
+                    <p class="text-gray-400 text-xs sm:text-sm font-light max-w-xl mx-auto">Complete your project profiling criteria below. Our management architecture responds with precision placement parameters within 2 business hours.</p>
+                </div>
+
+                <form class="space-y-6 bg-brandBlack/40 backdrop-blur-md border border-white/10 p-6 sm:p-10 rounded-2xl shadow-2xl" onsubmit="event.preventDefault(); alert('Transmission Successful.');">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-gray-400 font-mono">Full Name / Corporate Entity</label>
+                            <input type="text" required class="w-full bg-brandCharcoal/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-brandGold transition-all">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-gray-400 font-mono">Secure Email Address</label>
+                            <input type="email" required class="w-full bg-brandCharcoal/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-brandGold transition-all">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-gray-400 font-mono">Phone Vector</label>
+                            <input type="tel" class="w-full bg-brandCharcoal/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-brandGold transition-all">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-gray-400 font-mono">Event or Project Typology</label>
+                            <select class="w-full bg-brandCharcoal/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-gray-300 focus:outline-none focus:border-brandGold transition-all">
+                                <option>Live Performance Concert</option>
+                                <option>Luxury Event / Wedding Gala</option>
+                                <option>Full Album Studio Production</option>
+                                <option>Corporate Scoring/Songwriting</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-gray-400 font-mono">Target Date Selection</label>
+                            <input type="date" class="w-full bg-brandCharcoal/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-gray-400 focus:outline-none focus:border-brandGold transition-all">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest text-gray-400 font-mono">Performance Destination</label>
+                            <input type="text" placeholder="Global Delivery Options" class="w-full bg-brandCharcoal/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-600 focus:outline-none focus:border-brandGold transition-all">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-gray-400 font-mono">Scope Details</label>
+                        <textarea rows="4" class="w-full bg-brandCharcoal/60 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none focus:border-brandGold transition-all"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-4 bg-brandGold text-black font-bold tracking-widest text-xs uppercase rounded-xl transition-all duration-300 gold-glow transform hover:-translate-y-0.5">
+                        Transmit Request Parameters &rarr;
+                    </button>
+                </form>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-12 mt-12 border-t border-white/5 text-center text-xs text-gray-500 font-mono tracking-wider">
+                    <div><i class="fa-solid fa-bolt text-brandGold"></i> Fast Response Matrix</div>
+                    <div><i class="fa-solid fa-star text-brandGold"></i> Professional Execution</div>
+                    <div><i class="fa-solid fa-earth-americas text-brandGold"></i> Available Worldwide</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER ARCHITECTURE -->
+    <footer class="bg-brandBlack border-t border-white/5 relative z-10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 mb-16">
+                <div class="md:col-span-5 space-y-4">
+                    <h3 class="font-display text-xl font-black tracking-[0.2em] text-white">IJHAYCLASSICS</h3>
+                    <p class="text-xs text-gray-500 font-light max-w-sm leading-relaxed">A world-class premium ecosystem built around classical acoustic purity, digital sound innovation, and creative business infrastructure models.</p>
+                </div>
+                <div class="md:col-span-3 space-y-3">
+                    <h5 class="text-[10px] uppercase font-mono tracking-widest text-brandGold">Core Navigation</h5>
+                    <div class="flex flex-col gap-2 text-xs text-gray-400">
+                        <a href="#about" class="hover:text-white transition-colors">Biography Core</a>
+                        <a href="#services" class="hover:text-white transition-colors">Service Modules</a>
+                        <a href="#showcase" class="hover:text-white transition-colors">Audio Showcase</a>
+                    </div>
+                </div>
+                <div class="md:col-span-4 space-y-4">
+                    <h5 class="text-[10px] uppercase font-mono tracking-widest text-brandGold">Join Inner Circle</h5>
+                    <form class="flex gap-2" onsubmit="event.preventDefault(); alert('Subscribed.');">
+                        <input type="email" placeholder="Email Address" required class="w-full bg-brandCharcoal border border-white/10 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-brandGold">
+                        <button type="submit" class="bg-white text-black px-4 py-2 text-xs font-bold rounded-lg hover:bg-brandGold transition-colors">Join</button>
+                    </form>
+                    <div class="flex gap-4 pt-2 text-sm text-gray-500">
+                        <a href="#" class="hover:text-brandGold transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover:text-brandGold transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" class="hover:text-brandGold transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="hover:text-brandGold transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between items-center text-[10px] font-mono text-gray-600 gap-4">
+                <p>&copy; 2026 IJHAYCLASSICS BRAND. All Rights Reserved Internationally.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-gray-400">Privacy Protocols</a>
+                    <a href="#" class="hover:text-gray-400">Terms of Engagement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- RESPONSIVE DRAW HANDLING INTERACTIVITY SCRIPT -->
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.className = "fa-solid fa-xmark";
+            } else {
+                menu.classList.add('hidden');
+                icon.className = "fa-solid fa-bars-staggered";
+            }
+        }
+    </script>
 </body>
 </html>
